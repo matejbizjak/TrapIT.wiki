@@ -13,5 +13,5 @@ npm: 5.6.0
 
 
 vpraši jamška:
-eslint
+eslint,
 angular local install al global
