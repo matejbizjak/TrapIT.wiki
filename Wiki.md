@@ -3,7 +3,7 @@ npm: 5.6.0
 
 Zelo priporočam, da delate z [WebStorm](https://www.jetbrains.com/webstorm/) IDE-jem. Študentje imamo brezplačno licenco.
 In imaš mapo `klient` v enem oknu, `streznik` v drugem.
-V obeh mapah naredi `npm install`.
+V obeh mapah naredi `npm install` (WebStorm te sam opozori, da moraš to narediti - da so se spremenili paketi v `package.json`).
 ### Klient:
 Klienta poženeš z: `ng serve` v konzoli, ali pa si naštimaš v WebStorm-u, da ti poganja takole:
 * http://prntscr.com/jq8hbw
