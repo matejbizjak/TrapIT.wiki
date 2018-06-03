@@ -12,6 +12,7 @@ nodejs: 8.11.2 LTS
 npm: 5.6.0
 
 Zelo priporočam, da delate z [WebStorm](https://www.jetbrains.com/webstorm/) IDE-jem. Študentje imamo brezplačno licenco.
+In imaš mapo `klient` v enem oknu, `streznik` v drugem.
 ### Klient:
 Klienta poženeš z: `ng serve` v konzoli, ali pa si naštimaš v WebStorm-u, da ti poganja takole:
 * http://prntscr.com/jq8hbw
