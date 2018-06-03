@@ -1,5 +1,5 @@
-Node.js: 8.11.2 LTS
-npm: 5.6.0
+* Node.js: 8.11.2 LTS
+* npm: 5.6.0
 
 Zelo priporočam, da delate z [WebStorm](https://www.jetbrains.com/webstorm/) IDE-jem. Študentje imamo brezplačno licenco.
 In imaš mapo `klient` v enem oknu, `streznik` v drugem.
@@ -12,7 +12,7 @@ Klienta poženeš z: `ng serve` v konzoli, ali pa si naštimaš v WebStorm-u, da
 Strežnik poženeš tako (nodemon ti samo restarta strežnik ob spremembi kode):
 * http://prntscr.com/jq8idx
 
-Viri:
+### Viri:
 * [Building RESTful Web APIs with Node.js, Express, MongoDB and TypeScript](https://itnext.io/building-restful-web-apis-with-node-js-express-mongodb-and-typescript-part-1-2-195bdaf129cf)
 * [TypeORM](http://typeorm.io/#/)
 * [Angular quickstart](https://angular.io/guide/quickstart)
