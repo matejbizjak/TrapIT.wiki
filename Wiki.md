@@ -12,6 +12,8 @@ Klienta poženeš z: `ng serve` v konzoli, ali pa si naštimaš v WebStorm-u, da
 Strežnik poženeš tako (nodemon ti samo restarta strežnik ob spremembi kode):
 * http://prntscr.com/jq8idx
 
+Delaj na veji `test`, ali kreiraj svojo vejo (`dev-matej`, `dev-miha`, ...).
+
 ### Viri:
 * [Building RESTful Web APIs with Node.js, Express, MongoDB and TypeScript](https://itnext.io/building-restful-web-apis-with-node-js-express-mongodb-and-typescript-part-1-2-195bdaf129cf)
 * [TypeORM](http://typeorm.io/#/)
