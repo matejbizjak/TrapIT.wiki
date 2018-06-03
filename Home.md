@@ -11,7 +11,11 @@ Viri:
 nodejs: 8.11.2 LTS
 npm: 5.6.0
 
-
-vpraši jamška:
-eslint,
-angular local install al global
+Zelo priporočam, da delate z [WebStorm](https://www.jetbrains.com/webstorm/) IDE-jem. Študentje imamo brezplačno licenco.
+### Klient:
+Klienta poženeš z: ng serve v konzoli, ali pa si naštimaš v WebStorm-u, da ti poganja takole:
+http://prntscr.com/jq8hbw
+http://prntscr.com/jq8hin
+### Strežnik
+Strežnik poženeš tako (nodemon ti samo restarta strežnik ob spremembi kode):
+http://prntscr.com/jq8idx
