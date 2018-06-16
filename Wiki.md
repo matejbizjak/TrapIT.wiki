@@ -18,4 +18,5 @@ Delaj na veji `test`, ali kreiraj svojo vejo (`dev-matej`, `dev-miha`, ...).
 * [Building RESTful Web APIs with Node.js, Express, MongoDB and TypeScript](https://itnext.io/building-restful-web-apis-with-node-js-express-mongodb-and-typescript-part-1-2-195bdaf129cf)
 * [TypeORM](http://typeorm.io/#/)
 * [Angular quickstart](https://angular.io/guide/quickstart)
-[Angular Security - Authentication With JSON Web Tokens (JWT)](https://blog.angular-university.io/angular-jwt-authentication/)
+* [Angular Security - Authentication With JSON Web Tokens (JWT)](https://blog.angular-university.io/angular-jwt-authentication/)
+* [Angular Multi Language](https://angular.io/guide/i18n)
