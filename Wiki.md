@@ -20,3 +20,4 @@ Delaj na veji `test`, ali kreiraj svojo vejo (`dev-matej`, `dev-miha`, ...).
 * [Angular quickstart](https://angular.io/guide/quickstart)
 * [Angular Security - Authentication With JSON Web Tokens (JWT)](https://blog.angular-university.io/angular-jwt-authentication/)
 * [Angular Multi Language](https://github.com/ngx-translate/core)
+* [Express MySQL Session](https://www.npmjs.com/package/express-mysql-session)
