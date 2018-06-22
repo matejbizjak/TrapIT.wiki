@@ -1,3 +1,5 @@
+Program za bazo je [tukaj](https://bitbucket.org/marmiha/trapit_baza/src/master/) v mapi TextToSQL.
+
 * Node.js: 8.11.2 LTS
 * npm: 5.6.0
 
