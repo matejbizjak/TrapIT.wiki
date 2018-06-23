@@ -11,8 +11,7 @@ Klienta poženeš z: `ng serve` v konzoli, ali pa si naštimaš v WebStorm-u, da
 * http://prntscr.com/jq8hbw
 * http://prntscr.com/jq8hin
 ### Strežnik
-Strežnik poženeš z: `nodemon ./dist/server.js` (nodemon ti samo restarta strežnik ob spremembi kode), ali pa si naštimaš v WebStorm-u, da ti poganja takole:
-* http://prntscr.com/jq8idx
+Glej `package.json`
 
 Delaj na veji `test`, ali kreiraj svojo vejo (`dev-matej`, `dev-miha`, ...).
 
