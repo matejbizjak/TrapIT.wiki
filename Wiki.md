@@ -6,14 +6,15 @@ Program za bazo je [tukaj](https://bitbucket.org/marmiha/trapit_baza/src/master/
 Zelo priporočam, da delate z [WebStorm](https://www.jetbrains.com/webstorm/) IDE-jem. Študentje imamo brezplačno licenco.
 In imaš mapo `klient` v enem oknu, `streznik` v drugem.
 V obeh mapah naredi `npm install` (WebStorm te sam opozori, da moraš to narediti - da so se spremenili paketi v `package.json`).
+
+Delaj na veji `test`, ali kreiraj svojo vejo (`dev-matej`, `dev-miha`, ...).
+
 ### Klient:
 Klienta poženeš z: `ng serve` v konzoli, ali pa si naštimaš v WebStorm-u, da ti poganja takole:
 * http://prntscr.com/jq8hbw
 * http://prntscr.com/jq8hin
 ### Strežnik
 Glej `package.json`
-
-Delaj na veji `test`, ali kreiraj svojo vejo (`dev-matej`, `dev-miha`, ...).
 
 ### Viri:
 * [Building RESTful Web APIs with Node.js, Express, MongoDB and TypeScript](https://itnext.io/building-restful-web-apis-with-node-js-express-mongodb-and-typescript-part-1-2-195bdaf129cf)
