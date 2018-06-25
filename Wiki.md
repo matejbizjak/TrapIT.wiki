@@ -14,7 +14,8 @@ Klienta poženeš z: `ng serve` v konzoli, ali pa si naštimaš v WebStorm-u, da
 * http://prntscr.com/jq8hbw
 * http://prntscr.com/jq8hin
 ### Strežnik
-Glej `package.json`
+Strežnik poženeš z: `npm start` v konzoli, ali pa si naštimaš v WebStorm-u, da ti poganja takole:
+* http://prntscr.com/jz0gqm
 
 ### Viri:
 * [Building RESTful Web APIs with Node.js, Express, MongoDB and TypeScript](https://itnext.io/building-restful-web-apis-with-node-js-express-mongodb-and-typescript-part-1-2-195bdaf129cf)
