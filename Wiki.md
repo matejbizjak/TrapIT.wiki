@@ -5,11 +5,11 @@ Zelo priporočam, da delate z [WebStorm](https://www.jetbrains.com/webstorm/) ID
 In imaš mapo `klient` v enem oknu, `streznik` v drugem.
 V obeh mapah naredi `npm install` (WebStorm te sam opozori, da moraš to narediti - da so se spremenili paketi v `package.json`).
 
-Delaj na veji `test`, ali kreiraj svojo vejo (`dev-matej`, `dev-miha`, ...).
-
 V bazi moraš imeti kreiranega userja `trapit_user` z geslom `geslo123`. (glej nastavitve v datoteki `ormconfig.json` na strežniku). Nekaj skript za bazo je v `\docs\baza`. Drugo je na [tem](https://bitbucket.org/marmiha/trapit_baza/src/master/) repozitoriju.
 
 Geslo za vse uporabnike aplikacije je `geslo123`.
+
+Delaj na veji `test`, ali kreiraj svojo vejo (`dev-matej`, `dev-miha`, ...).
 
 ### Klient:
 Klienta poženeš z: `ng serve` v konzoli, ali pa si naštimaš v WebStorm-u, da ti poganja takole:
