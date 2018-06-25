@@ -9,6 +9,8 @@ Delaj na veji `test`, ali kreiraj svojo vejo (`dev-matej`, `dev-miha`, ...).
 
 V bazi moraš imeti kreiranega userja `trapit_user` z geslom `geslo123`. (glej nastavitve v datoteki `ormconfig.json` na strežniku). Nekaj skript za bazo je v `\docs\baza`. Drugo je na [tem](https://bitbucket.org/marmiha/trapit_baza/src/master/) repozitoriju.
 
+Geslo za vse uporabnike aplikacije je `geslo123`.
+
 ### Klient:
 Klienta poženeš z: `ng serve` v konzoli, ali pa si naštimaš v WebStorm-u, da ti poganja takole:
 * http://prntscr.com/jq8hbw
