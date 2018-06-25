@@ -1,5 +1,3 @@
-Program za bazo je [tukaj](https://bitbucket.org/marmiha/trapit_baza/src/master/) v mapi TextToSQL.
-
 * Node.js: 8.11.2 LTS
 * npm: 5.6.0
 
@@ -8,6 +6,8 @@ In imaš mapo `klient` v enem oknu, `streznik` v drugem.
 V obeh mapah naredi `npm install` (WebStorm te sam opozori, da moraš to narediti - da so se spremenili paketi v `package.json`).
 
 Delaj na veji `test`, ali kreiraj svojo vejo (`dev-matej`, `dev-miha`, ...).
+
+V bazi moraš imeti kreiranega userja `trapit_user` z geslom `geslo123`. (glej nastavitve v datoteki `ormconfig.json` na strežniku). Nekaj skript za bazo je v `\docs\baza`. Drugo je na [tem](Program za bazo je [tukaj](https://bitbucket.org/marmiha/trapit_baza/src/master/) v mapi TextToSQL.) repozitoriju.
 
 ### Klient:
 Klienta poženeš z: `ng serve` v konzoli, ali pa si naštimaš v WebStorm-u, da ti poganja takole:
