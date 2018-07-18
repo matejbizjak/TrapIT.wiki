@@ -11,4 +11,4 @@ To sem naredil za to, da lahko importaš ta service v katerem bodo v bodoče raz
 # COMPONENTS
 ### add-folder.component _(app/controllers/nastavitve/add-folder)_
 Komponenta z navodili in funkcijo (TODO), ki omogoča vstavljanje oz. dodajanje novih slik v bazo podatkov. Do nje lahko dostopa samo Admin (TODO).
-
+* _za enkrat ima samo funkcijo pridobivanja statične poti do map slik (še za dopolnit)_
