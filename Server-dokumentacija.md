@@ -12,4 +12,5 @@ Namen tega router-ja je, da se bilo kateri api-klici, ki getajo ali setajo kakš
 ## SERVICES
 
 ### Settings.service (src/services/)
-Uporablja se za funkcije API klicev [create an anchor](###Settings.router)
+Uporablja se za funkcije API klicev [Settings.router-ja](###Settings.router).
+* getBasePath(req: Request, res: Response, next: NextFunction) - _vrne http reply na api zahtevek_
