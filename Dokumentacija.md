@@ -19,4 +19,4 @@ Vodilo:
 * probajmo sloneti k modularnosti, vso kode ki jo naredimo (uporabnost, vsakega specifičnega dela naj bo prenosljiva)
 
 
-P.S "Koda do zdaj je super, brez problema ampak v prihodnje, bi bilo to super. Dokumentiranje je zgolj napotek, ni potrebno, samo bi nam pomagalo." - Miha
+_P.S "Koda do zdaj je super, brez problema ampak v prihodnje, bi bilo to super. Dokumentiranje je zgolj napotek, ni potrebno, samo bi nam pomagalo." - Miha_
