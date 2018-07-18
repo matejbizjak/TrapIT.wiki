@@ -2,8 +2,8 @@ Spodaj so kategorije znotaj backenda, če tista v kateri si delal manjka, dodaj.
 
 ***
 # ROUTES
-
-## Settings.router (src/routes/)
+### src/routes/
+## Settings.router
 Namen tega router-ja je, da se bilo kateri api-klici, ki getajo ali setajo kakšne informacije o serverju nahajajo oz. gredo skozi ta router. V ta route se posredujejo vsi "/api/settings/" klici.
 
 **Trenutni API-klici**
