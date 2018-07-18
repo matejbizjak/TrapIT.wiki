@@ -1,5 +1,5 @@
 ### Uvod
-Vedno bolj, ko programiram za za projekt, ugotavljam zakaj ljudje pišejo dokumentacijo. Moje mnenje je, da nam bo pisanje neke generalne dokumentacije zelo pomagalo. Zakaj? Splošno boljše je samo programiranje, kot ugotavljanje kako kateri del kode, ki je že napisan, deluje. Že tako ali tako so nekatere napisane funkcije težko razumljive na prvo oko, ugotavljanje kaj nek del kode dela pa vzame čas in voljo.
+Vedno bolj, ko programiram za za projekt, ugotavljam zakaj ljudje pišejo dokumentacijo. Moje mnenje je, da nam bo pisanje neke generalne dokumentacije zelo pomagalo. Zakaj? Splošno boljše je samo programiranje, kot ugotavljanje kako kateri del kode, ki je že napisan, deluje. Že tako ali tako so nekatere napisane funkcije težko razumljive na prvo oko, ugotavljanje kaj nek del kode dela pa vzame čas in voljo, pogovore imamo samo preko Discorda (vprašljivo, saj nikoli nismo vedno vsi prisotni).
 
 ***
 
