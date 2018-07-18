@@ -12,8 +12,14 @@ Namen tega router-ja je, da se bilo kateri api-klici, ki getajo ali setajo kakš
 **Trenutni API-klici**
 * "/settings/basePath" - _vrne trenutno nastavljeno statično pot do slik_
 
+***
+
 ### SERVICES
+
+***
+
 **__src/services/__**
+
 ### GlobalVarService
 Uporablja se za pridobivanje globalnih spremenljivk, ki so shranjenjene v GlobalServiceVariables.ts . To sem naredil zgolj, zaradi tega, ker na serverside nisem našel druge možnosti, kako bi si različni service-i delili, brali in spreminjali iste spremenljivke (kot naprimer pot_do slik, ki jih lahko spremeni en service, prebere pa drugi). Namen je takšen, da se vse operacije, ki se tičejo globalnih spremenljivk dodajajo v ta service.
 * **setBasePath(newBasePath: string): void** - _nastavi globalno spremenljivko basePath (tisto ko mamo za dostop do map slik) na novo, ki je podana funkciji_
@@ -23,8 +29,13 @@ Uporablja se za pridobivanje globalnih spremenljivk, ki so shranjenjene v Global
 Uporablja se za funkcije API klicev [Settings.router-ja](#settingsrouter-srcroutes).
 * **getBasePath(req: Request, res: Response, next: NextFunction)** - _vrne http reply na api zahtevek (uporablja GlobalVarService)_
 
-# DRUGO
-### /src/global-variables
+***
+
+### DRUGO
+
+***
+
+**/src/global-variables**
 ### GlobalServiceVariables
 Namen je shranjevanje globalnih spremenljivk, do katerih se dostopa z GlobalVarServicom. Trenutnte globalne spremenljivke so:
 * basePath: string - _uporabljamo za bazno pot do slik_
