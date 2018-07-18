@@ -11,6 +11,7 @@ To sem naredil za to, da lahko importaš ta service v katerem bodo v bodoče raz
  
 * **apiCall(apiZahteva: string)** -_vrne http reply na zahtevan api klic (ponavadi se na ta klic funkcije .subscribaš), ki je v obliki (<domena>/api/<apiZahteva>), domena  predpona api pred apiZahtevo se naštela na interceptorju http requestov._
 
+***
 
 ### COMPONENTS
 
