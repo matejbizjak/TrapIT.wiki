@@ -17,6 +17,7 @@ Kaj narediti:
 
 Vodilo:
 * probajmo sloneti k modularnosti, vso kode ki jo naredimo (uporabnost, vsakega specifičnega dela naj bo prenosljiva)
+* ni potrebno dokumentirati vsega, samo tisto kar mislite, da bi prišlo prav komu drugem v skupini(ali za razlago, ali za funkcionalnost)
 
 
 _P.S "Koda do zdaj je super, brez problema ampak v prihodnje, bi bilo to super. Dokumentiranje je zgolj napotek, ni potrebno, samo bi nam pomagalo." - Miha_
