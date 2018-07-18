@@ -2,11 +2,13 @@ Spodaj so kategorije znotaj frontenda, če tista v kateri si delal manjka, dodaj
 
 ***
 # SERVICES
-### api.service
-To sem naredil za to, da lahko importaš ta service v katerem bodo v bodoče razno razne funkcije (tudi testne), kar se tiče API klicev. 
+### api.service _(app/services/api)_
+To sem naredil za to, da lahko importaš ta service v katerem bodo v bodoče razno razne funkcije (tudi testne), kar se tiče API klicev. (tako ali tako se bo user_role preverjal na server_side)
+ 
 * **apiCall(apiZahteva: string)** _vrne http reply na zahtevan api klic, ki je v obliki (<domena>/api/<apiZahteva>), domena  predpona api pred apiZahtevo se naštela na interceptorju http requestov._
 
 
 # COMPONENTS
 ### add-folder.component _(app/controllers/nastavitve/add-folder)_
 Komponenta z navodili in funkcijo (TODO), ki omogoča vstavljanje oz. dodajanje novih slik v bazo podatkov. Do nje lahko dostopa samo Admin (TODO).
+
