@@ -19,7 +19,7 @@ Klienta poženeš z: `ng serve` v konzoli, ali pa si naštimaš v WebStorm-u, da
 Strežnik poženeš z: `npm start` v konzoli, ali pa si naštimaš v WebStorm-u, da ti poganja takole:
 * http://prntscr.com/jz0gqm
 ### Dokumentacija:
-* [a relative link](Dokumentacija.md)
+* [link](Dokumentacija.md)
 
 
 ### Viri:
