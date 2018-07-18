@@ -19,7 +19,7 @@ Klienta poženeš z: `ng serve` v konzoli, ali pa si naštimaš v WebStorm-u, da
 Strežnik poženeš z: `npm start` v konzoli, ali pa si naštimaš v WebStorm-u, da ti poganja takole:
 * http://prntscr.com/jz0gqm
 ### Dokumentacija:
-* [link](https://github.com/matejbizjak/TrapIT/wiki/Dokumentacija)
+* [uvod](https://github.com/matejbizjak/TrapIT/wiki/Dokumentacija)
 * [server-dokumentacija](https://github.com/matejbizjak/TrapIT/wiki/Server-dokumentacija)
 * [klient-dokumentacija](https://github.com/matejbizjak/TrapIT/wiki/Klient-dokumentacija)
 
