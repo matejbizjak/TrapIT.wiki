@@ -20,3 +20,5 @@ Vodilo:
 
 
 _P.S "Koda do zdaj je super, brez problema ampak v prihodnje, bi bilo to super. Dokumentiranje je zgolj napotek, ni potrebno, samo bi nam pomagalo." - Miha_
+
+***
