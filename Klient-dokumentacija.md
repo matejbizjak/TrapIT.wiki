@@ -1,7 +1,10 @@
 Spodaj so kategorije znotaj frontenda, če tista v kateri si delal manjka, dodaj.
 
 ***
-# SERVICES
+### SERVICES
+
+***
+
 ### app/services/api
 ### api.service 
 To sem naredil za to, da lahko importaš ta service v katerem bodo v bodoče razno razne funkcije (tudi testne), kar se tiče API klicev. (tako ali tako se bo user_role preverjal na backendu)
