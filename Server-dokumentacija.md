@@ -16,6 +16,6 @@ Uporablja se za pridobivanje globalnih spremenljivk, ki so shranjenjene v Global
 * **setBasePath(newBasePath: string): void** - _nastavi globalno spremenljivko basePath (tisto ko mamo za dostop do map slik) na novo, ki je podana funkciji_
 * **getBasePath(): string** - _funkcija vrne basePath_
 
-## Settings.service
+## SettingsService
 Uporablja se za funkcije API klicev [Settings.router-ja](#settingsrouter-srcroutes).
 * **getBasePath(req: Request, res: Response, next: NextFunction)** - _vrne http reply na api zahtevek (uporablja GlobalVarService)_
