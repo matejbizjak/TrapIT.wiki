@@ -19,3 +19,10 @@ Uporablja se za pridobivanje globalnih spremenljivk, ki so shranjenjene v Global
 ## SettingsService
 Uporablja se za funkcije API klicev [Settings.router-ja](#settingsrouter-srcroutes).
 * **getBasePath(req: Request, res: Response, next: NextFunction)** - _vrne http reply na api zahtevek (uporablja GlobalVarService)_
+
+#DRUGO
+###/src/global-variables
+##GlobalServiceVariables
+Namen je shranjevanje globalnih spremenljivk, do katerih se dostopa z GlobalVarServicom. Trenutnte globalne spremenljivke so:
+* basePath: string - _uporabljamo za bazno pot do slik_
+* databasePath: string _mogoče prihodnje v uporabi_
